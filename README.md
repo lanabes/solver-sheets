@@ -13,7 +13,7 @@ Guías gratis en castellano e inglés, ejemplos resueltos y una plantilla gratis
 - [Goal Seek in Google Sheets: four ways to do it](https://solver.lanabes.app/en/goal-seek-google-sheets/)
 - [OpenSolver for Google Sheets not working? What to check, and a free alternative](https://solver.lanabes.app/en/opensolver-google-sheets/)
 - [Free Solver template for Google Sheets](https://solver.lanabes.app/en/template/)
-- [The Solver add-on for Google Sheets](https://solver.lanabes.app/en/add-on/)
+- [Excel’s Solver, now in Google Sheets](https://solver.lanabes.app/en/add-on/)
 - [Free online linear programming solver](https://solver.lanabes.app/en/linear-programming-solver/)
 - [Terms of use · Solver for Google Sheets](https://solver.lanabes.app/en/terms/)
 
@@ -30,7 +30,7 @@ Guías gratis en castellano e inglés, ejemplos resueltos y una plantilla gratis
 - [Turnos de personal: la plantilla mínima que cubre la semana](https://solver.lanabes.app/ejemplos/turnos-de-personal/)
 - [Presupuesto de inversiones: qué proyectos aprobar](https://solver.lanabes.app/ejemplos/presupuesto-de-inversiones/)
 - [Plantilla Solver para Google Sheets](https://solver.lanabes.app/plantilla/)
-- [El complemento Solver para Google Sheets](https://solver.lanabes.app/complemento/)
+- [El Solver de Excel, ahora en Google Sheets](https://solver.lanabes.app/complemento/)
 - [Condiciones de uso · Solver para Google Sheets](https://solver.lanabes.app/condiciones/)
 
 ---

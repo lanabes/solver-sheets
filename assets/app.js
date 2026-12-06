@@ -349,4 +349,81 @@
     }
     if (repetir) repetir.addEventListener('click', animar);
   }
+  /* --------------------------- Página del complemento: el panel resuelve la hoja
+     Lo que se ve es lo que hace el complemento de verdad: con el modelo puesto, «Resolver»; lee la
+     hoja cambiando cada celda de una en una; escribe la solución y marca los límites agotados. */
+  var escena = document.querySelector('[data-solver-stage]');
+  if (escena) {
+    var sep = escena.getAttribute('data-miles') || ',';
+    var C = function (k) { return escena.querySelector('[data-c="' + k + '"]'); };
+    var goT = escena.querySelector('.sp-go-t');
+    var otra = escena.querySelector('.replay');
+    var coef = [[2, 1], [1, 1], [1, 0]];
+    var ben = [40, 30];
+    var relojes = [];
+    var luego = function (ms, fn) { relojes.push(setTimeout(fn, ms)); };
+    var fmt = function (n, conMiles) { var r = String(Math.round(n)); return conMiles ? r.replace(/\B(?=(\d{3})+(?!\d))/g, sep) : r; };
+    // Escribe en la hoja los valores que salen de unas cantidades dadas (las fórmulas del ejemplo)
+    var hoja = function (a, b) {
+      C('b4').textContent = a === null ? '' : fmt(a); C('c4').textContent = b === null ? '' : fmt(b);
+      var x = a || 0, y = b || 0;
+      [9, 10, 11].forEach(function (f, i) { C('d' + f).textContent = fmt(coef[i][0] * x + coef[i][1] * y); });
+      C('b6').textContent = fmt(ben[0] * x + ben[1] * y);
+    };
+    var subir = function (desde, hasta, ms, alPaso) {
+      var t0 = null;
+      var paso = function (t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / ms);
+        var e = 1 - Math.pow(1 - p, 3);
+        alPaso(desde + (hasta - desde) * e, p === 1);
+        if (p < 1 && escena.getAttribute('data-state') === 'done') requestAnimationFrame(paso);
+      };
+      requestAnimationFrame(paso);
+    };
+    var marcar = function (k, clase, si) { var el = C(k); if (el) el.classList.toggle(clase, si); };
+    var fin = function () {
+      relojes.forEach(clearTimeout); relojes = [];
+      hoja(20, 60);
+      C('z').textContent = fmt(2600, true);
+      goT.textContent = escena.getAttribute('data-solve');
+      escena.setAttribute('data-state', 'done');
+    };
+    var empezar = function () {
+      relojes.forEach(clearTimeout); relojes = [];
+      escena.querySelectorAll('.probe, .pop').forEach(function (el) { el.classList.remove('probe', 'pop'); });
+      if (reducir) { fin(); return; }
+      escena.setAttribute('data-state', 'setup');
+      goT.textContent = escena.getAttribute('data-solve');
+      hoja(null, null);
+      luego(900, function () { escena.setAttribute('data-state', 'press'); });
+      luego(1060, function () { escena.setAttribute('data-state', 'busy'); goT.textContent = escena.getAttribute('data-solving'); });
+      // Lee el modelo: una celda cada vez, como el complemento
+      luego(1350, function () { marcar('b4', 'probe', true); hoja(1, null); });
+      luego(1850, function () { marcar('b4', 'probe', false); marcar('c4', 'probe', true); hoja(null, 1); });
+      luego(2350, function () { marcar('c4', 'probe', false); hoja(null, null); });
+      luego(2650, function () {
+        escena.setAttribute('data-state', 'done');
+        goT.textContent = escena.getAttribute('data-solve');
+        ['b4', 'c4', 'b6'].forEach(function (k) { marcar(k, 'pop', true); });
+        subir(0, 1, 900, function (e, ultimo) {
+          hoja(ultimo ? 20 : 20 * e, ultimo ? 60 : 60 * e);
+          C('z').textContent = fmt(2600 * e, true);
+        });
+      });
+      // Por si el navegador frena la animación (pestaña en segundo plano): el final, siempre exacto
+      luego(3700, fin);
+    };
+    if (reducir || !('IntersectionObserver' in window)) {
+      fin();
+    } else {
+      escena.setAttribute('data-state', 'setup');
+      hoja(null, null);
+      var obsEscena = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting) { obsEscena.disconnect(); empezar(); }
+      }, { threshold: 0.2 });
+      obsEscena.observe(escena);
+    }
+    if (otra) otra.addEventListener('click', empezar);
+  }
 })();

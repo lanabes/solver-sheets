@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="x-default" href="https://solver.lanabes.app/en/add-on/">
 <meta name="theme-color" content="#FBFAF6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1512" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:site_name" content="Solver for Google Sheets">
@@ -28,9 +28,9 @@
 <link rel="preload" href="../../assets/fuentes/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/estilo.css">
 <script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')r.setAttribute('data-theme',t);}catch(e){}})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"The Solver add-on for Google Sheets","description":"Excel-style Solver and Goal Seek in the Extensions menu of any sheet: your own formulas, up to 200 variables free, answer and sensitivity reports.","inLanguage":"en","datePublished":"2026-10-31","dateModified":"2026-11-13","mainEntityOfPage":"https://solver.lanabes.app/en/add-on/","image":"https://solver.lanabes.app/assets/og/en-home.png","author":{"@type":"Organization","name":"lanabes","url":"https://solver.lanabes.app/"},"publisher":{"@type":"Organization","name":"lanabes","url":"https://solver.lanabes.app/","logo":{"@type":"ImageObject","url":"https://solver.lanabes.app/assets/icono-512.png"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How much does the Solver add-on cost?","acceptedAnswer":{"@type":"Answer","text":"Today it’s free, with no sign-up and no daily solve limit, for models of up to 200 variables and 500 constraints. If we ever add paid options, we’ll say so on this page first, and nothing will ever be charged unless you buy it."}},{"@type":"Question","name":"I get “access denied” when granting permission. What do I do?","acceptedAnswer":{"@type":"Answer","text":"Google shows each permission with its own checkbox, and if they aren’t all ticked, it denies access. Open Extensions → Solver → Solver… again and, in Google’s window, tick both boxes: see and edit the spreadsheet you use it in, and show its sidebar. The add-on can’t work without either of them."}},{"@type":"Question","name":"Does my data leave my spreadsheet?","acceptedAnswer":{"@type":"Answer","text":"It never reaches us. The add-on runs inside your Google account, can only read and write the spreadsheet you have open, and solves with the optimization service built into Google. It uses no servers of its own and has no permission to connect anywhere else."}},{"@type":"Question","name":"Does it solve nonlinear models, like Excel’s GRG?","acceptedAnswer":{"@type":"Answer","text":"No. It solves linear models with continuous, integer or binary variables: the equivalent of Excel’s “Simplex LP” method. If a formula multiplies two changing cells, it tells you which one instead of returning a wrong answer."}},{"@type":"Question","name":"What is the sensitivity report?","acceptedAnswer":{"@type":"Answer","text":"The same as Excel’s: for each constraint, how much the objective would improve with one more unit of the resource (the shadow price) and how far that holds; for each variable, how far its coefficient can move without changing the solution. The add-on adds a plain-English reading underneath. Like in Excel, it only exists when every variable is continuous."}},{"@type":"Question","name":"How is it different from the free template?","acceptedAnswer":{"@type":"Answer","text":"The template has its own table layout: you copy the sheet and type your problem into it. The add-on works on any sheet of yours, with your model as it is and your own formulas, like Excel’s Solver."}},{"@type":"Question","name":"Does it work with OpenSolver or Excel’s Solver?","acceptedAnswer":{"@type":"Answer","text":"It’s independent of both. If you come from Excel, the sidebar will feel familiar: objective cell, max, min or value, changing cells and constraints. If OpenSolver keeps failing, see why that happens ."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://solver.lanabes.app/en/"},{"@type":"ListItem","position":2,"name":"The add-on","item":"https://solver.lanabes.app/en/add-on/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Solver for Google Sheets","url":"https://solver.lanabes.app/en/add-on/","inLanguage":"en","applicationCategory":"BusinessApplication","operatingSystem":"Google Sheets (web)","description":"Excel-style Solver and Goal Seek in the Extensions menu of any sheet: your own formulas, up to 200 variables free, answer and sensitivity reports.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"lanabes","url":"https://solver.lanabes.app/"}}</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Skip to content</a>
@@ -45,98 +45,217 @@
   </div>
 </header>
 <main id="contenido">
-<div class="wrap">
-  <header class="article-head">
-    <ol class="crumbs"><li><a href="../../en/">Home</a></li><li aria-current="page">The add-on</li></ol>
-    <p class="eyebrow">Add-on · free</p>
-    <h1>The Solver add-on for Google Sheets</h1>
-    <p class="lede">Excel’s Solver, inside any Google Sheets spreadsheet: pick the objective cell, the changing cells and the limits, and click “Solve”. It reads your own formulas as they are, creates answer and sensitivity reports, and comes with Goal Seek too.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="#avisame">Notify me when it’s on the Marketplace</a>
-      <a class="btn btn-secondary" href="#how">How to use it</a>
+<section class="pl-hero" aria-labelledby="pl-title">
+  <div class="wrap">
+    <div class="pl-intro">
+      <h1 id="pl-title">Excel’s Solver, now in Google&nbsp;Sheets.</h1>
+      <div class="pl-intro-side">
+        <p class="lede">Choose the cell to maximize, the cells that can change and the limits they must respect. The add-on reads your own formulas, writes the best answer into your sheet and explains it with the same reports as Excel.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#avisame">Notify me when it’s live</a>
+          <a class="btn btn-secondary" href="#how">See how it works</a>
+        </div>
+        <p class="pl-status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Free. Coming to Google Workspace Marketplace as soon as Google completes its review.</span></p>
+      </div>
     </div>
-    <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>5 min read</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="2026-11-13">Updated November 13, 2026</time></span></div>
-  </header>
-
-  <div class="layout">
-    <article class="article">
-      <section class="summary" aria-label="In short">
-        <h2>In short</h2>
-        <ul>
-          <li><strong>Free up to 200 variables and 500 constraints</strong>, no daily solve limit, no sign-up.</li>
-          <li><strong>Excel-style reports</strong>: answer and sensitivity (shadow prices, reduced costs and ranges), with a plain-English reading.</li>
-          <li><strong>Your data never reaches us</strong>: it runs in your Google account and only touches the open spreadsheet.</li>
-        </ul>
-      </section>
-
-      <div class="callout note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.4"/></svg><div><p><strong>Status, November 13, 2026:</strong> the add-on is finished and we’re preparing it for Google Workspace Marketplace, where Google reviews every add-on before accepting it. Join the list below and we’ll e-mail you once, the day it launches. Meanwhile, the <a href="../../en/template/">free template</a> and the <a href="../../en/linear-programming-solver/">online solver</a> already work.</p></div></div>
-
-      <h2 id="what">What it does</h2>
-      <p class="first">It finds the values that give the best possible result (more profit, less cost, fewer hours) without breaking the limits you set. Use it for production mixes, transport, staff scheduling, budgets and any split of a resource that can’t cover everything. If you’re not sure how to set up a problem, the <a href="../../en/solver-google-sheets/">Solver guide</a> walks you through it.</p>
-      <ul>
-        <li><strong>Works on your sheet as it is.</strong> No need to copy the model into a special layout: it reads the objective and constraints from your own formulas (SUMPRODUCT, SUM, sums and products by numbers, references across tabs).</li>
-        <li><strong>Continuous, integer and binary variables</strong> (yes/no), with the “Make unconstrained variables non-negative” checkbox, as in Excel.</li>
-        <li><strong>Max, min or a specific value</strong> for the objective cell.</li>
-        <li><strong>Explains why it can’t</strong>: if there’s no solution, if the objective can grow forever or if a formula isn’t linear, it tells you which cell and leaves the sheet as it was.</li>
-        <li><strong>One-click Undo</strong> puts the previous values back.</li>
-        <li><strong>Goal Seek</strong> included, for when you just want one formula to hit a value by changing one cell.</li>
-        <li><strong>Remembers the model</strong> for each spreadsheet: close it, come back, it’s still there.</li>
-      </ul>
-
-      <h2 id="reports">Answer and sensitivity reports</h2>
-      <p class="first">After solving, two buttons create each report in a new tab, with the same columns as Excel’s:</p>
-      <div class="table-wrap">
-        <table class="data">
-          <thead><tr><th scope="col">Report</th><th scope="col">What it tells you</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Answer</strong></td><td>The objective and each changing cell before and after, and every constraint with its final value, whether it’s binding, and its slack.</td></tr>
-            <tr><td><strong>Sensitivity</strong></td><td>Each constraint’s shadow price (how much one more unit improves the objective) and how far it holds; each variable’s reduced cost and how far its coefficient can move without changing the solution.</td></tr>
-          </tbody>
-        </table>
+    <figure class="pl-stage" data-solver-stage data-solving="Reading your model…" data-solve="Solve" data-miles=",">
+      <figcaption class="sr-only">The add-on open next to a Google Sheets spreadsheet. The sheet is a workshop deciding how many parts A and B to make with 100 lathe hours and 80 mill hours. The Solver sidebar maximizes total profit (B6) by changing B4:C4, subject to D9:D11 ≤ E9:E11. When solved, it writes 20 parts A and 60 parts B, for $2,600 profit; the lathe and the mill end up at their limit.</figcaption>
+      <div class="pl-bar" aria-hidden="true">
+        <span class="pl-doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></svg><span>Production plan</span></span>
+        <span class="pl-path"><span>Extensions</span><span>Solver</span><span>Solver…</span></span>
       </div>
-      <p>Under the tables, a reading in plain sentences. For the workshop example in the guide: <em>“Each extra unit of ‘Lathe hours’ changes the objective by 10, as long as it doesn’t rise by more than 20.”</em> Every cell shows up with its name, taken from the labels in its row and column, as in Excel.</p>
-      <p>As in Excel, sensitivity only exists when every variable is continuous: with integer or binary variables, the add-on creates the answer report and explains why there’s no sensitivity.</p>
-
-      <h2 id="comparison">Compared with other add-ons</h2>
-      <p class="first">What each listing on Google Workspace Marketplace says, checked on November 13, 2026:</p>
-      <div class="table-wrap">
-        <table class="data">
-          <thead><tr><th scope="col"></th><th scope="col">This add-on</th><th scope="col">SolveSheet, free</th><th scope="col">Maxable, free</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Variables</th><td><strong>200</strong></td><td>10</td><td>5</td></tr>
-            <tr><th scope="row">Constraints</th><td><strong>500</strong></td><td>5</td><td>5 rows</td></tr>
-            <tr><th scope="row">Solves</th><td><strong>No limit</strong></td><td>No limit stated for Simplex LP; 3 cloud solves a month</td><td>10 a day</td></tr>
-            <tr><th scope="row">Sensitivity report</th><td><strong>Yes</strong></td><td>Pro plan only ($49 a year)</td><td>Not in its listing</td></tr>
-            <tr><th scope="row">Spanish interface</th><td><strong>Yes</strong></td><td>No</td><td>No</td></tr>
-            <tr><th scope="row">Price to remove limits</th><td>Not needed</td><td>$49 or $129 a year</td><td>$39 a year</td></tr>
-          </tbody>
-        </table>
+      <div class="pl-body" aria-hidden="true">
+        <div class="pl-sheet">
+          <table class="gs">
+            <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead>
+            <tbody>
+          <tr><th scope="row">1</th><td class="t1" colspan="5">Workshop with two parts: how many of each?</td></tr>
+          <tr><th scope="row">2</th><td class="t2" colspan="5">Made-up example for learning. Solver changes the green cells.</td></tr>
+          <tr><th scope="row">3</th><td></td><td class="b">Part A</td><td class="b">Part B</td><td></td><td></td></tr>
+          <tr><th scope="row">4</th><td>How many to make</td><td class="n chg" data-c="b4">20</td><td class="n chg" data-c="c4">60</td><td></td><td></td></tr>
+          <tr><th scope="row">5</th><td>Profit per part ($)</td><td class="n">40</td><td class="n">30</td><td></td><td></td></tr>
+          <tr><th scope="row">6</th><td>Total profit ($)</td><td class="n obj" data-c="b6">2600</td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">7</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">8</th><td class="h">Resource</td><td class="h">Part A</td><td class="h">Part B</td><td class="h">Used</td><td class="h">Available</td></tr>
+          <tr><th scope="row">9</th><td>Lathe hours</td><td class="n">2</td><td class="n">1</td><td class="n f" data-c="d9">100</td><td class="n">100</td></tr>
+          <tr><th scope="row">10</th><td>Mill hours</td><td class="n">1</td><td class="n">1</td><td class="n f" data-c="d10">80</td><td class="n">80</td></tr>
+          <tr><th scope="row">11</th><td>Part A orders</td><td class="n">1</td><td class="n">0</td><td class="n f" data-c="d11">20</td><td class="n">40</td></tr>
+          <tr><th scope="row">12</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">13</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">14</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">15</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">16</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">17</th><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">18</th><td></td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+          <div class="pl-tabs"><span>Example</span></div>
+        </div>
+        <div class="sp">
+          <div class="sp-head"><span>Solver</span><i></i></div>
+          <div class="sp-views">
+            <div class="sp-view sp-setup">
+              <span class="sp-lbl">Objective cell</span>
+              <span class="sp-field"><code>B6</code></span>
+              <span class="sp-seg"><span class="on">Max</span><span>Min</span><span>Value of</span></span>
+              <span class="sp-lbl">By changing cells</span>
+              <span class="sp-field"><code>B4:C4</code><span class="sp-type">Continuous</span></span>
+              <span class="sp-lbl">Subject to the constraints</span>
+              <span class="sp-field"><code>D9:D11 ≤ E9:E11</code></span>
+              <span class="sp-check"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i>Make unconstrained variables non-negative</span>
+              <span class="sp-go"><span class="sp-spin"></span><span class="sp-go-t">Solve</span></span>
+            </div>
+            <div class="sp-view sp-result">
+              <div class="sp-card">
+                <p class="sp-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path class="check" d="M7.8 12.4l2.9 2.9 5.6-6"/></svg><span>Optimal solution</span></p>
+                <span class="sp-lbl">Objective value · Example!B6</span>
+                <p class="sp-big" data-c="z">2,600</p>
+                <p class="sp-sub">in 6 s</p>
+                <span class="sp-lbl sp-rule">Changing cells</span>
+                <ul class="sp-list">
+                  <li><span class="sp-ref"><code>B4</code><small>How many to make · Part A</small></span><b data-c="rb4">20</b></li>
+                  <li><span class="sp-ref"><code>C4</code><small>How many to make · Part B</small></span><b data-c="rc4">60</b></li>
+                </ul>
+                <span class="sp-lbl sp-rule sp-two"><span>Constraints</span><span>Slack</span></span>
+                <ul class="sp-list"><li><span class="sp-ref"><code>D9 ≤ E9</code><em class="sp-tag" style="--i:0">at limit</em><small>Lathe hours</small></span><b>0</b></li><li><span class="sp-ref"><code>D10 ≤ E10</code><em class="sp-tag" style="--i:1">at limit</em><small>Mill hours</small></span><b>0</b></li><li><span class="sp-ref"><code>D11 ≤ E11</code><small>Part A orders</small></span><b>20</b></li></ul>
+                <span class="sp-ghost">Undo</span>
+                <span class="sp-lbl sp-rule">Report in a new tab</span>
+                <span class="sp-reports"><span>Answer</span><span>Sensitivity</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <p>SolveSheet also solves nonlinear models on its server, in its paid plans; this add-on doesn’t. If you spot something out of date, write to <a href="mailto:rubenblanquez@gmail.com">rubenblanquez@gmail.com</a> and we’ll fix it.</p>
+      <div class="pl-foot">
+        <span>The example the add-on creates for you: two parts, two machines.</span>
+        <button class="replay" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg>Solve again</button>
+      </div>
+    </figure>
+  </div>
+</section>
 
-      <h2 id="how">How to use it</h2>
-      <ol class="steps">
-        <li><strong>Open the sidebar.</strong> In your spreadsheet, <span class="menu-path"><span>Extensions</span><span>Solver</span><span>Solver…</span></span>. The first time, Google asks for permission: the add-on can only see and edit the spreadsheet you have open and show its sidebar.</li>
-        <li><strong>Objective cell.</strong> The one with the formula you want to maximize or minimize (or bring to a value). Select it in the sheet and click the selection button next to the field.</li>
-        <li><strong>Changing cells.</strong> Your decisions: how many units, how many people, how much money. They must be numbers typed by hand or empty. Choose whether they’re continuous, integer or binary.</li>
-        <li><strong>Constraints.</strong> A range, the sign and the limit: for example <code>D9:D11 ≤ E9:E11</code> compares three rows at once. The limit can be a number or a cell.</li>
-        <li><strong>Solve.</strong> The add-on writes the solution into your cells and shows the objective value, which constraints are binding and the report buttons. Not convinced? “Undo”.</li>
-      </ol>
-      <div class="callout ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.3 2.3 4.2-4.6"/></svg><div><p><strong>First time?</strong> In the sidebar, “Insert a worked example” creates a tab with the workshop from the guide, ready to go. Click “Solve” and you’ll see the answer (2,600) in a second.</p></div></div>
+<section class="section pl-how" id="how" aria-labelledby="how-t">
+  <div class="wrap">
+    <div class="pl-head">
+      <h2 id="how-t">Set it up the way you would in Excel.</h2>
+      <p>Open it from <span class="menu-path"><span>Extensions</span><span>Solver</span><span>Solver…</span></span> in any spreadsheet. Four fields, one button.</p>
+    </div>
+    <ol class="pl-flow">
+      <li><span class="pl-n">1</span><h3>Objective cell</h3><p>The formula to make as large or as small as possible, or to bring to an exact value: profit, cost, hours.</p></li>
+      <li><span class="pl-n">2</span><h3>Changing cells</h3><p>Your decisions: how many to make, ship or hire. Continuous, whole numbers or yes/no.</p></li>
+      <li><span class="pl-n">3</span><h3>Constraints</h3><p>The limits: machine hours, budget, demand. A whole range at once, such as <code>D9:D11 ≤ E9:E11</code>.</p></li>
+      <li><span class="pl-n">4</span><h3>Solve</h3><p>The answer goes into your cells, the limits that bind are marked, and Undo puts everything back.</p></li>
+    </ol>
+    <p class="pl-note">First time? The sidebar’s “Insert a worked example” creates the workshop above, ready to solve. To learn how to turn a real problem into a model, read the <a href="../../en/solver-google-sheets/">Solver guide</a>.</p>
+  </div>
+</section>
 
-      <h2 id="limits">Limits and good practice</h2>
+<section class="section section-alt" id="reports" aria-labelledby="reports-t">
+  <div class="wrap pl-split">
+    <div class="pl-split-text">
+      <h2 id="reports-t">Reports that say what the numbers mean.</h2>
+      <p>After solving, one click creates the answer or the sensitivity report in a new tab, with the same columns as Excel: final values, slack, shadow prices, reduced costs and allowable ranges.</p>
+      <p>Underneath, every figure is written out as a sentence. You can act on a shadow price without having taken a course in linear programming.</p>
+      <p class="pl-fine">As in Excel, sensitivity needs every changing cell to be continuous. With integer or yes/no cells you get the answer report and a note explaining why.</p>
+    </div>
+    <figure class="pl-report">
+      <figcaption class="sr-only">Part of the sensitivity report the add-on creates for the workshop example: shadow price 10 for lathe hours, 20 for mill hours and 0 for part A orders, with its plain-English reading.</figcaption>
+      <div aria-hidden="true">
+        <p class="pl-report-t">Sensitivity Report 1</p>
+        <p class="pl-report-s">Constraints</p>
+        <div class="pl-report-wrap">
+          <table class="gs gs-report">
+            <thead><tr><th>Cell</th><th>Name</th><th>Final value</th><th>Shadow price</th><th>Constraint R.H. side</th><th>Allowable increase</th><th>Allowable decrease</th></tr></thead>
+            <tbody>
+              <tr><td><code>Example!D9</code></td><td>Lathe hours</td><td class="n">100</td><td class="n sombra">10</td><td class="n">100</td><td class="n">20</td><td class="n">20</td></tr>
+              <tr><td><code>Example!D10</code></td><td>Mill hours</td><td class="n">80</td><td class="n sombra">20</td><td class="n">80</td><td class="n">20</td><td class="n">20</td></tr>
+              <tr><td><code>Example!D11</code></td><td>Part A orders</td><td class="n">20</td><td class="n sombra">0</td><td class="n">40</td><td class="n">no limit</td><td class="n">20</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pl-report-s">How to read it</p>
+        <ul class="pl-read"><li>Each extra unit of “Lathe hours” changes the objective by 10, as long as it doesn’t rise by more than 20.</li><li>Each extra unit of “Mill hours” changes the objective by 20, as long as it doesn’t rise by more than 20.</li><li>“Part A orders” has room to spare (20): raising it doesn’t improve the result.</li></ul>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="what" aria-labelledby="what-t">
+  <div class="wrap">
+    <div class="pl-head">
+      <h2 id="what-t">Everything you rely on in Excel’s Solver.</h2>
+      <p>For production mixes, transport, shift planning, budgets and any split of a resource that can’t cover everything.</p>
+    </div>
+    <dl class="pl-features">
+      <div><dt>Your formulas, as they are</dt><dd>SUMPRODUCT, SUM, sums and products by numbers, references across tabs. No special layout to copy into.</dd></div>
+      <div><dt>Whole-number and yes/no decisions</dt><dd>Integer and binary changing cells, plus “Make unconstrained variables non-negative”, as in Excel.</dd></div>
+      <div><dt>Max, min or a target</dt><dd>Make the objective as large or small as possible, or bring it to the value you need.</dd></div>
+      <div><dt>Errors that point to the cell</dt><dd>No solution, an objective that grows forever or a formula that isn’t linear: it says which cell and leaves the sheet as it was.</dd></div>
+      <div><dt>One-click Undo</dt><dd>Not convinced by the answer? The previous values come straight back.</dd></div>
+      <div><dt>Saved models</dt><dd>Keep several models in the same spreadsheet and switch between them from the sidebar.</dd></div>
+      <div><dt>Goal Seek included</dt><dd>When you only need one formula to hit a value by changing one cell.</dd></div>
+      <div><dt>English and Spanish</dt><dd>The sidebar and the reports follow the language of your Google account.</dd></div>
+    </dl>
+    <div class="pl-limits" id="limits">
+      <h3>Good to know</h3>
       <ul>
-        <li>Up to <strong>200 changing cells</strong> and <strong>500 constraints</strong> (each cell of a range counts as one).</li>
-        <li>To read your model, the add-on changes the cells one at a time and watches your formulas respond: it takes about a second per changing cell. When it finishes, the sheet is either as it was or holds the solution.</li>
+        <li>Up to <strong>200 changing cells</strong> and <strong>500 constraints</strong>; each cell of a range counts as one.</li>
+        <li>To read your model, the add-on changes the cells one at a time and watches your formulas respond: about a second per changing cell. When it finishes, the sheet is either as it was or holds the solution.</li>
         <li>The model must be <strong>linear</strong>: no multiplying two changing cells together, and no IF, MAX or powers that depend on them.</li>
-        <li>If the sheet has random formulas (RAND) or formulas that depend on the time, the answer may not be stable.</li>
+        <li>Formulas with random numbers (RAND) or that depend on the time can give an unstable answer.</li>
       </ul>
+    </div>
+  </div>
+</section>
 
-      <h2 id="help">Help and contact</h2>
-      <p class="first">If something doesn’t work or you miss a feature, write to <a href="mailto:rubenblanquez@gmail.com">rubenblanquez@gmail.com</a> with a screenshot and, if you can, a copy of the sheet without confidential data. We answer in English and Spanish.</p>
-      <p>The terms of use are in <a href="../../en/terms/">Terms</a>, and what we do (and don’t do) with data is in <a href="../../en/privacy/#add-on">Privacy</a>.</p>
+<section class="section section-alt" id="privacy" aria-labelledby="privacy-t">
+  <div class="wrap pl-split pl-split-even">
+    <div class="pl-split-text">
+      <h2 id="privacy-t">Your data stays in your spreadsheet.</h2>
+      <p>The add-on runs inside your Google account and solves with the optimization service built into Google. It has no servers of its own, no sign-up and no tracking, and nothing you type ever reaches us.</p>
+      <p>Details in the <a href="../../en/privacy/#add-on">privacy policy</a> and the <a href="../../en/terms/">terms of use</a>.</p>
+    </div>
+    <div class="pl-perms">
+      <p class="pl-perms-t">The only two permissions it asks for</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></svg><div><strong>See and edit the spreadsheet you use it in</strong><span>To read your model and write the answer. Only the open spreadsheet, never your other files.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16"/></svg><div><strong>Show its sidebar</strong><span>The Solver panel next to your sheet.</span></div></li>
+      </ul>
+      <p class="pl-perms-n">Google asks for each one with its own checkbox. Tick both, or the add-on can’t open.</p>
+    </div>
+  </div>
+</section>
 
-      <h2 id="faq">Frequently asked questions</h2>
+<section class="section" id="comparison" aria-labelledby="comparison-t">
+  <div class="wrap">
+    <div class="pl-head">
+      <h2 id="comparison-t">More for free than the other Solver add-ons.</h2>
+      <p>What each listing on Google Workspace Marketplace says, checked on November 13, 2026.</p>
+    </div>
+    <div class="table-wrap pl-compare">
+      <table class="data">
+        <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col" class="pl-us">This add-on</th><th scope="col">SolveSheet, free</th><th scope="col">Maxable, free</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Price</th><td class="pl-us">Free</td><td>Free; $49 or $129 a year to remove limits</td><td>Free; $39 a year to remove limits</td></tr>
+          <tr><th scope="row">Changing cells</th><td class="pl-us">200</td><td>10</td><td>5</td></tr>
+          <tr><th scope="row">Constraints</th><td class="pl-us">500</td><td>5</td><td>5 rows</td></tr>
+          <tr><th scope="row">Solves</th><td class="pl-us">No limit</td><td>No limit stated for Simplex LP; 3 cloud solves a month</td><td>10 a day</td></tr>
+          <tr><th scope="row">Sensitivity report</th><td class="pl-us">Yes, with plain-English reading</td><td>Pro plan only</td><td>Not in its listing</td></tr>
+          <tr><th scope="row">Spanish interface</th><td class="pl-us">Yes</td><td>No</td><td>No</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="pl-fine">SolveSheet also solves nonlinear models on its server in its paid plans; this add-on solves linear models, like Excel’s “Simplex LP”. If you spot something out of date, write to <a href="mailto:rubenblanquez@gmail.com">rubenblanquez@gmail.com</a> and we’ll correct it.</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="faq" aria-labelledby="faq-t">
+  <div class="wrap pl-faq">
+    <div class="pl-head">
+      <h2 id="faq-t">Questions</h2>
+      <p id="help">Something not working, or a feature you miss? Write to <a href="mailto:rubenblanquez@gmail.com">rubenblanquez@gmail.com</a> with a screenshot and, if you can, a copy of the sheet without confidential data. We answer in English and Spanish.</p>
+    </div>
+    <div>
       <div class="faq">
         <details>
           <summary>How much does the Solver add-on cost?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary>
@@ -167,12 +286,47 @@
           <div class="a"><p>It’s independent of both. If you come from Excel, the sidebar will feel familiar: objective cell, max, min or value, changing cells and constraints. If OpenSolver keeps failing, see <a href="../../en/opensolver-google-sheets/">why that happens</a>.</p></div>
         </details>
       </div>
-      <div class="callout warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.3 4.3L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5M12 17.4v.3"/></svg><div><p><strong>The answer is only as good as the model.</strong> If a constraint is missing or a number is wrong, the solution may be impossible to carry out. Always review it before you decide anything with it.</p></div></div>
-    </article>
-    <aside class="aside"><nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#what">What it does</a></li><li><a href="#reports">Answer and sensitivity reports</a></li><li><a href="#comparison">Compared with other add-ons</a></li><li><a href="#how">How to use it</a></li><li><a href="#limits">Limits and good practice</a></li><li><a href="#help">Help and contact</a></li><li><a href="#faq">Frequently asked questions</a></li></ol>
-      <div class="aside-cta"><strong>Free template</strong><span>The examples on this page, ready to solve in your Google Sheets.</span><a class="btn btn-primary btn-sm" href="https://docs.google.com/spreadsheets/d/1VkL8--0mcGrZkiEQhltmVe38QTWw7zW-6PERQBRPP9o/copy" target="_blank" rel="noopener" data-plantilla>Make a copy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></nav></aside>
+      <div class="callout warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.3 4.3L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5M12 17.4v.3"/></svg><div><p><strong>The answer is only as good as the model.</strong> If a constraint is missing or a number is wrong, the solution may be impossible to carry out. Always review it before deciding.</p></div></div>
+    </div>
   </div>
-</div>
+</section>
+
+<section class="section" id="avisame" aria-labelledby="avisame-t">
+  <div class="wrap">
+    <div class="waitlist" data-reveal>
+      <div class="waitlist-grid">
+        <div>
+          <p class="eyebrow">Waitlist</p>
+          <h2 id="avisame-t">Want it in every sheet, without copying templates?</h2>
+          <p class="lede">We’ve built a Google Sheets add-on with Solver and Goal Seek, and we’re preparing it for Google’s Marketplace. <strong>Join the list and we’ll e-mail you just once, the day it launches.</strong></p>
+          <ul class="perks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>It reads your model as it is, with your own formulas.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Integer and binary variables, answer and sensitivity reports, and Goal Seek.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>It runs in your Google account: your data never reaches us.</span></li>
+          </ul>
+        </div>
+        <form class="wl-form" data-state="idle" data-endpoint="https://script.google.com/macros/s/AKfycbwQmEJsMEwahu4BLXoV_xvwo-aQ2-lAGDU6h97BB30XY1FvimbSGr1M9hIXH60bJUx9/exec" data-origen="/en/add-on/" novalidate>
+          <div class="wl-fields">
+            <label class="wl-label" for="wl-principal">Your e-mail</label>
+            <div class="wl-row">
+              <input id="wl-principal" type="email" name="correo" autocomplete="email" inputmode="email" placeholder="name@gmail.com" maxlength="254" required aria-describedby="wl-help-principal wl-err-principal">
+              <button class="btn" type="submit"><span class="wl-spin" aria-hidden="true"></span><span class="label">Notify me</span></button>
+            </div>
+            <div class="wl-hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+            <p class="wl-error" id="wl-err-principal" role="alert" aria-live="assertive"></p>
+            <p class="wl-help" id="wl-help-principal">Free, no strings attached. No newsletters, no ads, and you can unsubscribe anytime. <a href="../../en/privacy/">How we handle your e-mail</a>.</p>
+          </div>
+          <div class="wl-done" role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path class="check" d="M7.8 12.4l2.9 2.9 5.6-6"/></svg><div><strong>You’re on the list. Thanks.</strong><span>We’ll e-mail you once, the day the add-on is on the Marketplace.</span></div></div>
+          <div class="wl-uso" role="group" aria-labelledby="wl-uso-t-principal">
+            <p class="wl-uso-t" id="wl-uso-t-principal">One last thing, if you like: what would you use it for?</p>
+            <div class="wl-chips"><button class="wl-chip" type="button" data-uso="produccion" aria-pressed="false">Production or blending</button><button class="wl-chip" type="button" data-uso="transporte" aria-pressed="false">Transport or routing</button><button class="wl-chip" type="button" data-uso="turnos" aria-pressed="false">Staff scheduling</button><button class="wl-chip" type="button" data-uso="presupuesto" aria-pressed="false">Budgets and investments</button><button class="wl-chip" type="button" data-uso="estudios" aria-pressed="false">Coursework or study</button><button class="wl-chip" type="button" data-uso="otro" aria-pressed="false">Something else</button></div>
+            <p class="wl-uso-ok" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
 
 </main>
 <footer class="foot">
