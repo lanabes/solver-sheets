@@ -48,8 +48,8 @@
     <ol class="crumbs"><li><a href="../">Inicio</a></li><li aria-current="page">Privacidad</li></ol>
     <p class="eyebrow">Privacidad</p>
     <h1>Qué hacemos con tus datos</h1>
-    <p class="lede">La versión corta: la web no usa cookies ni analítica, la plantilla y el complemento no nos envían nada y, si te apuntas a la lista de espera, guardamos tu correo solo para avisarte.</p>
-    <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="2026-10-31">Revisado el 31 de octubre de 2026</time></span></div>
+    <p class="lede">La versión corta: la web no usa cookies ni analítica, la plantilla y el complemento no nos envían tus datos y, si te apuntas a la lista de espera, guardamos tu correo solo para avisarte.</p>
+    <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="2026-12-08">Revisado el 8 de diciembre de 2026</time></span></div>
   </header>
 
   <div class="layout">
@@ -98,7 +98,7 @@
       <p>Cuando haces una copia de la plantilla, la copia es tuya y vive en tu Google Drive. El script se ejecuta dentro de tu cuenta, solo puede leer y escribir esa hoja y no tiene permiso para conectarse a internet. No recibimos nada: ni tus datos, ni que la has copiado.</p>
 
       <h2 id="complemento">El complemento para Google Sheets</h2>
-      <p class="first">El complemento Solver se ejecuta dentro de tu cuenta de Google. <strong>No recibimos ningún dato tuyo</strong>: ni el contenido de tus hojas, ni tu correo, ni que lo usas. No usa servidores propios, no tiene analítica ni publicidad y no vende ni comparte datos con nadie.</p>
+      <p class="first">El complemento Solver se ejecuta dentro de tu cuenta de Google. <strong>No recibimos tus datos</strong>: ni el contenido de tus hojas, ni tu correo, ni que lo usas. La única excepción son los informes técnicos de errores, que se explican <a href="#proteccion">más abajo</a>. No usa servidores propios, no tiene analítica ni publicidad y no vende ni comparte datos con nadie.</p>
       <p>Para funcionar, le pides a Google dos permisos:</p>
       <ul>
         <li><strong>Ver y modificar la hoja de cálculo en la que lo usas</strong> (no las demás de tu Google Drive): lee las celdas del modelo, escribe la solución y crea, si se lo pides, las pestañas de los informes y del ejemplo.</li>
@@ -113,6 +113,19 @@
       </ul>
       <p>El uso que hace el complemento de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">política de datos de usuario de los servicios de API de Google</a>, incluidos sus requisitos de uso limitado.</p>
 
+      <h2 id="proteccion">Cómo protegemos tus datos</h2>
+      <p class="first">Estas son las medidas que protegen los datos que maneja el complemento: las celdas de la hoja en la que lo usas y el modelo que guarda en ella.</p>
+      <ul>
+        <li><strong>Se quedan dentro de Google.</strong> El complemento funciona en Google Apps Script, en tu propia cuenta de Google. Tu hoja nunca se copia, se envía ni se guarda en un servidor nuestro: no tenemos ninguno. No tiene permiso para conectarse a internet.</li>
+        <li><strong>Cifrado.</strong> Tu hoja y el modelo guardado en ella siguen en la infraestructura de Google, que cifra los datos en tránsito (HTTPS/TLS) y en reposo.</li>
+        <li><strong>El acceso mínimo.</strong> Solo pide acceso a la hoja en la que lo abres (no al resto de tu Google Drive) y permiso para mostrar su panel. No puede leer tu correo, tus contactos ni tus otros archivos.</li>
+        <li><strong>Nadie mira tus hojas.</strong> Nadie, tampoco quien lo ha hecho, puede abrir ni leer tus hojas a través del complemento.</li>
+        <li><strong>Ni se comparten, ni se venden, ni entrenan IA.</strong> No cedemos, vendemos ni compartimos tus datos, y no usamos los datos obtenidos de las API de Google Workspace para desarrollar, mejorar ni entrenar modelos generales de inteligencia artificial o aprendizaje automático.</li>
+        <li><strong>Informes de errores.</strong> Si el complemento falla, Google Apps Script anota un mensaje técnico del error y la línea de nuestro código donde ocurrió, en nuestro proyecto de Google Cloud. Solo sirve para arreglar fallos, solo lo ve quien desarrolla el complemento y Google lo borra a los 30 días.</li>
+        <li><strong>Clave Pro.</strong> Si escribes una clave de licencia Pro, se guarda en tu propia cuenta de Google, en el espacio privado del complemento para tu usuario. Se comprueba dentro del complemento, sin conectarse a nada.</li>
+        <li><strong>Tú decides.</strong> Para borrar lo que guardó el complemento, borra la hoja, o pulsa «Restablecer» en el panel y borra de su lista los modelos guardados. Para quitarle el acceso, desinstálalo o retíraselo en <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>.</li>
+      </ul>
+
       <h2 id="responsable">Quién es el responsable</h2>
       <div class="table-wrap">
         <table class="data kv">
@@ -124,7 +137,7 @@
       </div>
       <p>Si esta política cambia, cambiará también la fecha de arriba.</p>
     </article>
-    <aside class="aside"><nav class="toc" aria-label="En esta página"><p>En esta página</p><ol><li><a href="#lista">La lista de espera</a></li><li><a href="#borrarte">Cómo borrarte</a></li><li><a href="#web">La web</a></li><li><a href="#plantilla">La plantilla</a></li><li><a href="#complemento">El complemento para Google Sheets</a></li><li><a href="#responsable">Quién es el responsable</a></li></ol>
+    <aside class="aside"><nav class="toc" aria-label="En esta página"><p>En esta página</p><ol><li><a href="#lista">La lista de espera</a></li><li><a href="#borrarte">Cómo borrarte</a></li><li><a href="#web">La web</a></li><li><a href="#plantilla">La plantilla</a></li><li><a href="#complemento">El complemento para Google Sheets</a></li><li><a href="#proteccion">Cómo protegemos tus datos</a></li><li><a href="#responsable">Quién es el responsable</a></li></ol>
       <div class="aside-cta"><strong>Plantilla gratis</strong><span>Los ejemplos de esta web, listos para resolver en tu Google Sheets.</span><a class="btn btn-primary btn-sm" href="https://docs.google.com/spreadsheets/d/1wYO8tv6pRsg1gmECqQLtMpFOm7IOn-0MS4rO8Z0BDJQ/copy" target="_blank" rel="noopener" data-plantilla>Hacer una copia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></nav></aside>
   </div>
 </div>
